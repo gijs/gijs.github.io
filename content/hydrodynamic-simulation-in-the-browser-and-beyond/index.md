@@ -1,6 +1,6 @@
 ---
 title: "Hydrodynamic simulation in the browser (and beyond)"
-date: 2026-17-12T10:00:00+02:00
+date: 2026-12-17T10:00:00+02:00
 draft: false
 ---
 
