@@ -1,7 +1,7 @@
 ---
 title: "Hydrodynamic simulation in the browser (and beyond)"
 date: 2026-12-17T10:00:00+02:00
-draft: false
+draft: true
 ---
 
 Every hydrologist knows what it takes to model and run a simulation: It involves QGIS for the model schematisation, uploading it to the cloud, waiting in a queue for it to run, ordering postprocessing, and finally downloading the results. 
